@@ -1,0 +1,63 @@
+.tn-admin-stats {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+.tn-admin-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px;
+    border: 1px solid #eee;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.tn-admin-card-title {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #555;
+}
+
+.tn-admin-card-value {
+    font-size: 32px;
+    font-weight: 700;
+    color: #2ecc71;
+}
+
+.tn-admin-top-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.tn-admin-top-list li {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px dashed #eee;
+}
+
+.tn-admin-top-list li:last-child {
+    border-bottom: none;
+}
+
+.tn-admin-top-list a {
+    text-decoration: none;
+    color: #0073aa;
+    font-weight: 500;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.tn-admin-top-list a:hover {
+    color: #135e96;
+}
+
+.tn-admin-top-list span {
+    font-weight: 700;
+    color: #e74c3c;
+}
